@@ -1,0 +1,5 @@
+name = input("enter your name: ")
+marks = int(input("enter marks: "))
+number = int(input("enter your number: "))
+a = "The name of the student is {} , his marks are {} and mobile number is {}".format(name,marks,number)
+print(a)
