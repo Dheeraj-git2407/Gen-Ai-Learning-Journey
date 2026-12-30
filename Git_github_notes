@@ -1,8 +1,8 @@
-## Git learning commands ---------------->
+# Git learning commands ---------------->
 * git init - initializes a folder as a git repository it means it starts tracking that folder 
 *git status - To see what is the status of repository and whats going on in file 
 
-Now our code is in 4 statges while using git -
+## Now our code is in 4 statges while using git -
 1) Working directory 
 2) staging area
 3) Local repository 
@@ -10,49 +10,50 @@ Now our code is in 4 statges while using git -
 
 * git config --global user.name "your name" and git config --global user.email "your email" 
 by this command we updated our username and user email .
-The big four commands -
+## The big four commands -
 1) git init - It initialzes a brand new repository which was do not existing before.
 2) git status - To basically see the status of all files that which files are in staging area which files are getting tracked which is not getting traced etc.
 3) git add - To add file into staging area.
 4) git commit -m "any message" - By this command you commit or we can say make a checkpoint .
 
 
-To see all commits or checkpoints -
+## To see all commits or checkpoints -
 *git log 
 *git log --oneline - to see all commits in one line 
 *git restore --staged file name - to remove any file from staging area.
 *git ignore - if i do not want to commit any particular file but i want that that file should be exist in my codebase then i wil use this command 
 
-Branching In Git  -
+## Branching In Git  ------------->
 Branching is like we are making a copy of our main branch and our orignal branch is working as it is but we can do more work or commits in second brach it's like i do not want to disturb my main branch for any new work i want to do and after that work is done i can merge it in main branch and delete tha second copy of branch.
-To make a new branch ----->
+
+# To make a new branch ----->
 *git branch "branch name" - it will create a new branch 
-to go to second branch we use----------->
+# to go to second branch we use----------->
 *git switch "branch name" = switches to new branch.
 *git branch -d "branch name" = To delete a branch.
 *git merge "branch name" = To merge the branch into main branch.
 *git switch -c "branch name" = it will create a new branch and automatically switch to that new branch .
 
 
-Stashing ------->
+## Stashing ------->
 To temporarliy store all files in a stash folder and clean our working tree.
 *git stash - to create stash 
 *git stash list - to see stashed files
 *git stash pop - to remove all files from temporary folder and bring them again in working environment  .
 
 
-Git Tagging------------>
+## Git Tagging------------>
 **git tag -a mainfiles -m "my work" - to create a tag --------> this was a annotated tag
 **git tag mainfile ----------> this was lightweight tag 
 
 
-Using Github To Host Repository ------------>
+## Using Github To Host Repository ------------>
 If i Want to show my git commits in github then i will clone it 
 *git clone "clone url" - only this command will not clone the repository because in git bash that is my private repository so i have to prove it to gitbash that it is mine.
 *git push origin main - pushes your file to github 
 *git pull - to pull the changes that ccoured in main github repository 
 
-Forking------------------->
+## Forking------------------->
 its like i don't have access to some repository but i want to do change and pull a request then i will use fork it will clone the whole repository and the owner of this repository will be me and after doing changes i can raise a pull request.
 
 
